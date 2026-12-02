@@ -135,7 +135,7 @@ services:
   # kafbat/kafka-ui is the maintained fork of provectus/kafka-ui (unmaintained
   # since 2024). Pinned like the Kafka image for reproducible builds.
   kafka-ui:
-    image: kafbat/kafka-ui:v1.5.0
+    image: kafbat/kafka-ui:v1.5.1
     container_name: streamsage-kafka-ui
     ports:
       - "8080:8080"
